@@ -3,6 +3,17 @@
 Protótipo simulado desenvolvido em equipe na disciplina de Fundamentos de
 Sistemas Ciberfísicos, no curso de Ciência da Computação da PUCPR.
 
+## 🏆 Reconhecimento acadêmico
+
+**1º lugar — Melhor Projeto de Fundamentos de Sistemas Ciberfísicos**
+
+Projeto premiado pela Pontifícia Universidade Católica do Paraná (PUCPR), em reconhecimento à criatividade, ao empenho e à excelência no desenvolvimento.
+
+- **Curso:** Ciência da Computação
+- **Semestre:** 2026.2
+- **Professor:** Alison Luis Lando
+- **Data do certificado:** 25 de novembro de 2026.
+
 ## Circuito no Wokwi
 
 <p align="center">
